@@ -97,3 +97,38 @@ ul a:hover {
     border-color: white;
     color: white;
 }
+
+@media (max-width: 768px){
+.container{
+    width: 100% ;
+    min-height: 100vh;
+    padding:15px;
+    background-size: cover;
+    background-position: center;
+
+}
+header{
+flex-direction: column;
+gap: 15px;
+}
+ul{
+    width: 100px;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.content{
+    width: 100%;
+    margin-top: 30px;
+}
+
+.contnet h2{
+    font-size: 50px;
+}
+
+.contnet p {
+width: 100%;
+max-width: 100%;
+letter-spacing: 1px;
+}
+}
